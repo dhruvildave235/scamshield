@@ -1,0 +1,146 @@
+[
+ {
+  "id": "upi-pin-only-to-pay",
+  "topic": "UPI",
+  "tags": "upi pin receive money send money never share pin number secret upi",
+  "text": "Your UPI PIN is only needed to send money out of your account. You never enter it to receive money. Enter it only on the official PIN screen of your UPI app, and never tell it to anyone.",
+  "source_title": "NPCI UPI Safety Shield",
+  "source_url": "https://npci.org.in/what-we-do/upi/upi-safety-shield"
+ },
+ {
+  "id": "collect-request-trap",
+  "topic": "UPI scam",
+  "tags": "collect request payment request approve pin receive refund",
+  "text": "Fraudsters send a 'collect request' and say you must approve it and enter your PIN to receive money or a refund. Approving it actually pulls money out of your account. If an app asks for your PIN, you are paying, not receiving.",
+  "source_title": "RBI press release on fraud awareness (BE(A)WARE booklet)",
+  "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=53185"
+ },
+ {
+  "id": "qr-scan-to-pay-only",
+  "topic": "UPI scam",
+  "tags": "qr code scan receive money",
+  "text": "Scanning a QR code is only for paying. Nobody needs you to scan a QR code to give you money. Treat any such request as a scam sign.",
+  "source_title": "NPCI UPI Safety Shield",
+  "source_url": "https://npci.org.in/what-we-do/upi/upi-safety-shield"
+ },
+ {
+  "id": "verify-receiver-name",
+  "topic": "UPI",
+  "tags": "verify upi id receiver name before paying",
+  "text": "Before paying, check the receiver's name that your UPI app shows for the UPI ID or number. Do not pay if the name does not match who you expect.",
+  "source_title": "NPCI UPI Safety Shield",
+  "source_url": "https://npci.org.in/what-we-do/upi/upi-safety-shield"
+ },
+ {
+  "id": "never-share-otp-pin",
+  "topic": "Fraud prevention",
+  "tags": "otp pin cvv password card details bank officials share",
+  "text": "Never share your account number, login ID, password, PIN, UPI PIN, OTP or card details with anyone, not even someone who says they are from the bank and sounds genuine.",
+  "source_title": "RBI press release on fraud awareness (BE(A)WARE booklet)",
+  "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=53185"
+ },
+ {
+  "id": "fake-customer-care",
+  "topic": "Fraud prevention",
+  "tags": "fake customer care number search engine social media helpline",
+  "text": "Fraudsters put fake bank or wallet helpline numbers on websites, social media and search results. Get helpline numbers only from your bank's official website, app or card.",
+  "source_title": "RBI press release on fraud awareness (BE(A)WARE booklet)",
+  "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=53185"
+ },
+ {
+  "id": "debit-sms-not-you",
+  "topic": "Fraud response",
+  "tags": "debit sms unauthorised transaction block upi inform bank immediately money deducted unknown debit alert not me",
+  "text": "If you get a debit SMS for a payment you did not make, tell your bank or wallet provider immediately and ask them to block all ways of debit, including UPI.",
+  "source_title": "RBI press release on fraud awareness (BE(A)WARE booklet)",
+  "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=53185"
+ },
+ {
+  "id": "fake-loan-offers",
+  "topic": "Loans",
+  "tags": "fake loan app message lender logo aadhaar pan nbfc",
+  "text": "Fake loan offers often use the logo of a known lender and may even show fake ID documents. Be careful with any loan message or app you did not look for, and check the lender on official sources before sharing documents.",
+  "source_title": "News report on RBI BE(A)WARE booklet (fake loan offers)",
+  "source_url": "https://zeenews.india.com/personal-finance/bank-customers-alert-rbi-cautions-individuals-against-calls-emails-otp-scams-check-how-to-stay-safe-2447621.html"
+ },
+ {
+  "id": "prize-needs-fee",
+  "topic": "Scam sign",
+  "tags": "lottery prize reward fee tax processing claim",
+  "text": "A real prize or lottery does not ask you to pay a fee or tax first to receive it. A message that asks for money before giving you a prize is a classic scam.",
+  "source_title": "Paytm blog: how to stay safe from UPI fraud",
+  "source_url": "https://paytm.com/blog/payments/upi/how-to-stay-safe-from-upi-fraud-in-2026/"
+ },
+ {
+  "id": "report-1930",
+  "topic": "Fraud response",
+  "tags": "report fraud 1930 helpline cybercrime portal cybercrime.gov.in lost money scammed cheated fraud victim who to call phone number complaint police report online fraud",
+  "text": "If you lose money to online fraud, call the national helpline 1930 or report at the National Cyber Crime Reporting Portal, cybercrime.gov.in. The helpline is run by state police.",
+  "source_title": "PIB: MHA helpline 1930 and cybercrime.gov.in",
+  "source_url": "https://pib.gov.in/Pressreleaseshare.aspx?PRID=1814120"
+ },
+ {
+  "id": "golden-hour",
+  "topic": "Fraud response",
+  "tags": "golden hour report quickly first hour freeze money how fast report time freeze",
+  "text": "Report as fast as you can, ideally within the first hour. Quick reporting gives police and banks the best chance to trace money and hold it in the receiving account.",
+  "source_title": "Advisory: Financial fraud and the Golden Hour (West Bengal IT&E dept)",
+  "source_url": "https://cscoe.itewb.gov.in/upload/advisory-n/Advisory _Golden Hour_V1.pdf"
+ },
+ {
+  "id": "report-not-fir",
+  "topic": "Fraud response",
+  "tags": "1930 fir reversal refund guarantee late report",
+  "text": "Calling 1930 is not the same as filing an FIR, and it does not automatically reverse a payment. It starts the financial-fraud response process. Even if time has passed, still report.",
+  "source_title": "The420: guide to responding to cyber fraud in India",
+  "source_url": "https://the420.in/?p=95060"
+ },
+ {
+  "id": "zero-liability",
+  "topic": "Your rights",
+  "tags": "zero liability three working days unauthorised transaction bank report negligence",
+  "text": "Under RBI rules for unauthorised electronic transactions, if the fault is not yours or the bank's and you tell the bank within 3 working days, your liability is zero. Later reporting can limit what you get back, and if you shared your credentials you can bear the loss until you report. Any loss after you report is borne by the bank.",
+  "source_title": "RBI circular: Limiting Liability of Customers in Unauthorised Electronic Banking Transactions (2017)",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11040"
+ },
+ {
+  "id": "loan-apr-kfs",
+  "topic": "Loans",
+  "tags": "apr annual percentage rate key fact statement kfs interest cost fees safe interest rate",
+  "text": "Do not judge a loan by the headline interest rate alone. Ask for the Key Facts Statement, which explains the loan in simple language and includes the APR, the all-in yearly cost with the lender's charges, plus the repayment schedule. Compare APRs between offers.",
+  "source_title": "RBI: Key Facts Statement (KFS) for Loans & Advances, Apr 2024",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12663"
+ },
+ {
+  "id": "loan-cooling-off",
+  "topic": "Loans",
+  "tags": "cooling off period exit digital loan look-up",
+  "text": "For digital loans, borrowers must be given a cooling-off or look-up period during which they can exit the loan. The lender's board sets its length, and it cannot be less than one day.",
+  "source_title": "RBI: Key Facts Statement (KFS) for Loans & Advances, Apr 2024",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12663"
+ },
+ {
+  "id": "loan-offer-comparison",
+  "topic": "Loans",
+  "tags": "compare loan offers digital lending app apr penal charges monthly repayment",
+  "text": "RBI's digital lending rules expect loan offers on an app to show the lender's name, amount, tenor, APR, monthly repayment and any penal charges so you can compare fairly.",
+  "source_title": "RBI Digital Lending Directions, 2025",
+  "source_url": "https://www.rbi.org.in/scripts/BS_CircularIndexDisplay.aspx?Id=12848"
+ },
+ {
+  "id": "how-upi-pay-works",
+  "topic": "UPI basics",
+  "tags": "how to send money via upi steps limit send money pay someone steps how to use upi transfer",
+  "text": "In general, to pay by UPI you pick a person, UPI ID, QR or merchant in your UPI app, check the receiver's name and amount, then approve with your UPI PIN. Your bank checks the request, the receiver's bank gets the money, and the app shows a status and reference number. Limits vary by bank, app and payment type, so check your own app.",
+  "source_title": "Cashfree blog: how UPI works",
+  "source_url": "https://www.cashfree.com/blog/upi-full-form-meaning-how-it-works/"
+ },
+ {
+  "id": "loan-no-single-safe-rate",
+  "topic": "Loans",
+  "tags": "safe interest rate loan per month monthly rate annual yearly 3% 36% high interest online app instant loan compare apr cost how much is too high",
+  "text": "There is no single 'safe' interest rate for a loan, so compare the APR, the all-in yearly cost, across lenders. A rate quoted per month is far bigger per year: for example, 3% per month is at least about 36% per year before any compounding, plus fees. Be extra careful with online apps that quote only a monthly rate, and check the lender is a regulated one before sharing documents.",
+  "source_title": "RBI: Key Facts Statement (KFS) for Loans & Advances, Apr 2024",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12663"
+ }
+]
