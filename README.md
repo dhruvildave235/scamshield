@@ -48,7 +48,7 @@ Keep `MOCK_MODE=true` in `.env` to test without using any IBM quota. Never commi
 ## Files
 `App.py` (Flask server) · `Index.html`, `Style.css` (interface) · `agents.py` (pipeline) · `granite_client.py` (safe Granite wrapper) · `classifier.py`, `train_classifier.py` · `redaction.py` · `scam_rules.py` · `kb_search.py` · `data/` · `models/`
 
-## Limitations (honest notes)
+## Limitations 
 - The classifier is a prototype: ~88% accuracy in 5-fold cross-validation on a small, hand-written sample set (83 messages). It is not a measure of real-world accuracy.
 - The model learned from English and Hinglish text; for Hindi and Gujarati script, the keyword rules and Granite's explanation do most of the work.
 - Privacy masking is pattern-based and can miss unusual formats.
